@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360">
+  <rect width="720" height="360" rx="12" fill="#ffffff"/>
+  <rect x="18" y="18" width="684" height="324" rx="10" fill="#f7fbfa" stroke="#d9e1df"/>
+  <text x="44" y="64" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#17313a">Day 1 Route Placeholder</text>
+  <text x="44" y="96" font-family="Arial, sans-serif" font-size="17" fill="#65767b">Airport → Burlington Square → Little India → Merlion → Chinatown</text>
+  <path d="M80 230 L190 160 L305 214 L430 135 L565 205 L640 150" fill="none" stroke="#d44d36" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#ffffff" stroke="#0b3d4a" stroke-width="5">
+    <circle cx="80" cy="230" r="16"/><circle cx="190" cy="160" r="16"/><circle cx="305" cy="214" r="16"/><circle cx="430" cy="135" r="16"/><circle cx="565" cy="205" r="16"/><circle cx="640" cy="150" r="16"/>
+  </g>
+</svg>

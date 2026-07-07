@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360">
+  <rect width="720" height="360" rx="12" fill="#ffffff"/>
+  <rect x="18" y="18" width="684" height="324" rx="10" fill="#f7fbfa" stroke="#d9e1df"/>
+  <text x="44" y="64" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#17313a">Day 4 Route Placeholder</text>
+  <text x="44" y="96" font-family="Arial, sans-serif" font-size="17" fill="#65767b">Burlington Square → Victoria Theatre → Changi Airport → Taoyuan</text>
+  <path d="M85 190 L210 132 L338 215 L495 148 L640 220" fill="none" stroke="#b06a00" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#ffffff" stroke="#0b3d4a" stroke-width="5">
+    <circle cx="85" cy="190" r="16"/><circle cx="210" cy="132" r="16"/><circle cx="338" cy="215" r="16"/><circle cx="495" cy="148" r="16"/><circle cx="640" cy="220" r="16"/>
+  </g>
+</svg>

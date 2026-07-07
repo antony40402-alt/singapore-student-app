@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360">
+  <rect width="720" height="360" rx="12" fill="#ffffff"/>
+  <rect x="18" y="18" width="684" height="324" rx="10" fill="#f7fbfa" stroke="#d9e1df"/>
+  <text x="44" y="64" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#17313a">Day 2 Route Placeholder</text>
+  <text x="44" y="96" font-family="Arial, sans-serif" font-size="17" fill="#65767b">Lau Pa Sat → Cultural Centre → Ubi → MBS → City Square</text>
+  <path d="M82 165 C180 95, 268 242, 366 170 S520 82, 638 230" fill="none" stroke="#28746b" stroke-width="12" stroke-linecap="round"/>
+  <g fill="#ffffff" stroke="#0b3d4a" stroke-width="5">
+    <circle cx="82" cy="165" r="16"/><circle cx="230" cy="205" r="16"/><circle cx="366" cy="170" r="16"/><circle cx="510" cy="120" r="16"/><circle cx="638" cy="230" r="16"/>
+  </g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360">
+  <rect width="720" height="360" rx="12" fill="#ffffff"/>
+  <rect x="18" y="18" width="684" height="324" rx="10" fill="#f7fbfa" stroke="#d9e1df"/>
+  <text x="44" y="64" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#17313a">Day 3 Route Placeholder</text>
+  <text x="44" y="96" font-family="Arial, sans-serif" font-size="17" fill="#65767b">NAFA → Haji Lane → Founder Bak Kut Teh → Esplanade → Clarke Quay</text>
+  <path d="M90 245 L220 124 L345 185 L470 130 L615 245" fill="none" stroke="#2d74b8" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#ffffff" stroke="#0b3d4a" stroke-width="5">
+    <circle cx="90" cy="245" r="16"/><circle cx="220" cy="124" r="16"/><circle cx="345" cy="185" r="16"/><circle cx="470" cy="130" r="16"/><circle cx="615" cy="245" r="16"/>
+  </g>
+</svg>
